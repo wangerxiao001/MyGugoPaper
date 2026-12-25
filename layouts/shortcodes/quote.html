@@ -1,0 +1,8 @@
+<figure class="post-quote">
+  <blockquote class="post-quote__text">
+    {{ .Inner | $.Page.RenderString }}
+  </blockquote>
+  {{- with .Get "source" }}
+  <figcaption class="post-quote__source">——{{ . }}</figcaption>
+  {{- end }}
+</figure>
