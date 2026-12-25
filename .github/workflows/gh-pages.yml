@@ -36,7 +36,7 @@ jobs:
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v3
         with:
-          hugo-version: 'latest' # 自动使用最新版 Hugo
+          hugo-version: '0.157.0' # 固定版本，避免 Hugo 0.158+ 删除当前主题使用的旧字段
           extended: true         # 使用增强版（PaperMod 主题通常需要这个）
 
       - name: Setup Pages
